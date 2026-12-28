@@ -24,8 +24,8 @@ jobs:
         - "9.6.7"
         - "9.8.4"
         - "9.10.3"
-        - "9.12.2"
-        - "9.14.1"
+        - "9.12.5"
+        - "9.14.2"
         # FIXME: Add windows-latest back to CI once it is passing.
         os: [ubuntu-latest]
 
@@ -51,8 +51,8 @@ jobs:
           - {ghc: "9.6.7" , os: "macos-latest"}
           - {ghc: "9.8.4" , os: "macos-latest"}
           - {ghc: "9.10.3", os: "macos-latest"}
-          - {ghc: "9.12.2", os: "macos-latest"}
-          - {ghc: "9.14.1", os: "macos-latest"}
+          - {ghc: "9.12.5", os: "macos-latest"}
+          - {ghc: "9.14.2", os: "macos-latest"}
     env:
       # OpenSSL is installed in a non-standard location in MacOS. See
       # https://github.com/actions/virtual-environments/blob/main/images/macos/macos-latest-Readme.md
